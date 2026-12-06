@@ -25,22 +25,12 @@ For each format played this century an annual % of fee paying players is calcula
 
 (Total of fee paying player selections) / (no of matches \* 11) \* 100
 
-
-
 Only teams listed in cricketarchive are used (some cancelled matches are not listed but these are very few).
-
-
 
 Fee paying schools include independent schools as well as a few grammar schools that charge fees.
 
-
-
 [How England cricket teams have changed. The rise & rise of players from fee paying schools.](https://onemoresummer.co.uk/post/how-england-cricket-teams-have-changed-the-rise-rise-of-players-from-fee-paying-schools/)
 
-
-
 [Are scholarships cricket’s biggest red herring?](https://onemoresummer.co.uk/post/are-scholarships-crickets-biggest-red-herring/)
-
- 
 
 [Does your county have more or less male English cricketers who went to Independent School than the national average?](https://onemoresummer.co.uk/post/does-your-county-have-more-or-less-male-english-cricketers-who-went-to-independent-school-than-the-national-average/)
